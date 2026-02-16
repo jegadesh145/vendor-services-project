@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Vendor Registration</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to bottom right, #f1f8e9, #fce4ec);
+      color: #333;
+      line-height: 1.6;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: #0d3b66;
+      color: #fff;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .logo span {
+      color: #f4d35e;
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+    }
+
+    .nav-links li {
+      margin: 0 15px;
+    }
+
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: #f4d35e;
+    }
+
+    .lang-toggle {
+      margin-left: 20px;
+      background: #f4d35e;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      color: #0d3b66;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 60px auto 40px;
+      background: #fff;
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+      transform: perspective(1000px) rotateX(1.5deg);
+      transition: transform 0.4s ease;
+    }
+
+    .container:hover {
+      transform: perspective(1000px) rotateX(0deg) scale(1.01);
+    }
+
+    h2 {
+      text-align: center;
+      color: #0d3b66;
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-top: 12px;
+      font-weight: 500;
+      color: #444;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 6px;
+      border: 2px solid #ccc;
+      border-radius: 10px;
+      font-size: 15px;
+      transition: border 0.3s ease;
+    }
+
+    input:focus, select:focus {
+      border-color: #0d3b66;
+      outline: none;
+    }
+
+    button[type="submit"] {
+      width: 100%;
+      margin-top: 25px;
+      background: #0d3b66;
+      color: #fff;
+      padding: 12px;
+      border: none;
+      border-radius: 30px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    button[type="submit"]:hover {
+      background: #083255;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #0d3b66;
+      color: white;
+      margin-top: auto;
+      font-size: 14px;
+    }
+
+    .tamil {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">Street<span>Support</span></div>
+    <div class="nav-right">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="lang-toggle" onclick="toggleLanguage()">தமிழ்</button>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h2 class="english">Non-Licensed Street Vendor Registration</h2>
+    <h2 class="tamil">உரிமம் இல்லாத தெருவணிகர் பதிவு</h2>
+
+    <form id="vendorForm" onsubmit="registerVendor(event)">
+      <label class="english">Full Name</label>
+      <label class="tamil">முழு பெயர்</label>
+      <input type="text" id="name" required />
+
+      <label class="english">Mobile Number</label>
+      <label class="tamil">கைபேசி எண்</label>
+      <input type="tel" id="mobile" pattern="[0-9]{10}" required />
+
+      <label class="english">Items You Sell</label>
+      <label class="tamil">நீங்கள் விற்பனை செய்யும் பொருட்கள்</label>
+      <input type="text" id="items" required />
+
+      <label class="english">Preferred Location</label>
+      <label class="tamil">விருப்பமான விற்பனை இடம்</label>
+      <input type="text" id="location" required />
+
+      <label class="english">Do you currently have a license?</label>
+      <label class="tamil">உங்களிடம் தற்போதைய உரிமம் இருக்கிறதா?</label>
+      <select id="license" required>
+        <option value="">Select</option>
+        <option value="no">No</option>
+        <option value="yes">Yes</option>
+      </select>
+
+      <button type="submit" class="english">Register Now</button>
+      <button type="submit" class="tamil">பதிவு செய்யவும்</button>
+    </form>
+  </div>
+
+  <footer>
+    &copy; 2025 Street Vendor Support. All Rights Reserved.
+  </footer>
+
+  <script>
+    function toggleLanguage() {
+      const tamilEls = document.querySelectorAll('.tamil');
+      const engEls = document.querySelectorAll('.english');
+      const isTamilVisible = tamilEls[0].style.display === 'block';
+
+      tamilEls.forEach(el => el.style.display = isTamilVisible ? 'none' : 'block');
+      engEls.forEach(el => el.style.display = isTamilVisible ? 'block' : 'none');
+
+      document.querySelector('.lang-toggle').textContent = isTamilVisible ? 'தமிழ்' : 'English';
+    }
+
+    function registerVendor(event) {
+      event.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const mobile = document.getElementById('mobile').value.trim();
+      const items = document.getElementById('items').value.trim();
+      const location = document.getElementById('location').value.trim();
+      const license = document.getElementById('license').value;
+
+      if (name && mobile && items && location && license) {
+        alert("Registration successful! Our team will contact you.");
+        document.getElementById('vendorForm').reset();
+      } else {
+        alert("Please fill out all fields.");
+      }
+    }
+  </script>
+
+</body>
+</html>

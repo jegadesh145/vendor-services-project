@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Government Schemes for Street Vendors</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to right, #f8f9fa, #e3f2fd);
+      color: #333;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: #0d3b66;
+      color: #fff;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .logo span {
+      color: #f4d35e;
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+    }
+
+    .nav-links li {
+      margin: 0 15px;
+    }
+
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: #f4d35e;
+    }
+
+    .lang-toggle {
+      margin-left: 20px;
+      background: #f4d35e;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      color: #0d3b66;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0d3b66, #0077b6);
+      padding: 60px 20px;
+      text-align: center;
+      color: white;
+      animation: fadeInDown 1.2s ease-out;
+    }
+
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+      padding: 25px;
+      transform: perspective(1000px) rotateY(2deg);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      position: relative;
+    }
+
+    .card:hover {
+      transform: perspective(1000px) rotateY(0deg) scale(1.03);
+      box-shadow: 0 20px 30px rgba(0, 0, 0, 0.15);
+    }
+
+    .card h3 {
+      color: #0d3b66;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #0d3b66;
+      color: white;
+      font-size: 14px;
+    }
+
+    .tamil {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">Street<span>Support</span></div>
+    <div class="nav-right">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="schems.html">Schemes</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="lang-toggle" onclick="toggleLanguage()">தமிழ்</button>
+    </div>
+  </nav>
+
+  <header>
+    <h1 class="english">Government Schemes for Street Vendors</h1>
+    <h1 class="tamil">தெருவணிகர்களுக்கான அரசு திட்டங்கள்</h1>
+    <p class="english">Explore support programs from Central and Tamil Nadu governments</p>
+    <p class="tamil">மத்திய மற்றும் தமிழக அரசின் ஆதரவு திட்டங்களை அறியுங்கள்</p>
+  </header>
+
+  <div class="container">
+    <!-- Card 1 -->
+    <a class="card" href="https://pmsvanidhi.mohua.gov.in/" target="_blank">
+      <h3 class="english">PM SVANidhi Yojana</h3>
+      <h3 class="tamil">பிரதம மந்திரி ஸ்வநிதி திட்டம்</h3>
+      <p class="english">Offers ₹10,000 collateral-free loan to street vendors for business continuity with interest subsidy.</p>
+      <p class="tamil">தெருவணிகர்களுக்கான ரூ.10,000 வரை அடைமையில்லா கடன் மற்றும் வட்டிச் சலுகை வழங்கும் திட்டம்.</p>
+    </a>
+  
+    <!-- Card 2 -->
+    <a class="card" href="https://www.tnulm.tn.gov.in/" target="_blank">
+      <h3 class="english">Tamil Nadu Urban Livelihood Mission</h3>
+      <h3 class="tamil">தமிழ்நாடு நகர வாழ்வாதார திட்டம்</h3>
+      <p class="english">Supports urban poor including street vendors with skill development, employment, and micro-enterprise promotion.</p>
+      <p class="tamil">தெருவணிகர்கள் உள்ளிட்ட நகர்ப்புற ஏழைகளுக்கான திறன்கல்வி மற்றும் சுயதொழில் உதவி.</p>
+    </a>
+  
+    <!-- Card 3 -->
+    <a class="card" href="https://www.tn.gov.in/scheme/data_view/7371" target="_blank">
+      <h3 class="english">Vendor ID & Smart Cards (TN)</h3>
+      <h3 class="tamil">வணிகர் அடையாள அட்டை திட்டம்</h3>
+      <p class="english">Issued by local bodies to identify and authorize street vendors officially in Tamil Nadu.</p>
+      <p class="tamil">தமிழ்நாட்டில் தெருவணிகர்களுக்கான அரசு அங்கீகாரம் பெற அடையாள அட்டைகள்.</p>
+    </a>
+  
+    <!-- Card 4 -->
+    <a class="card" href="https://nulm.gov.in/" target="_blank">
+      <h3 class="english">National Urban Livelihoods Mission (NULM)</h3>
+      <h3 class="tamil">தேசிய நகர வாழ்வாதார திட்டம்</h3>
+      <p class="english">Provides training, credit access, and vendor markets under central urban poverty alleviation program.</p>
+      <p class="tamil">மத்திய அரசின் நகர்த்திட்டத்தில், பயிற்சி, கடன் மற்றும் சந்தை வசதிகள்.</p>
+    </a>
+  
+    <!-- Card 5 -->
+    <a class="card" href="https://www.tn.gov.in/scheme/data_view/7370" target="_blank">
+      <h3 class="english">Chief Minister’s Street Vendor Scheme (TN)</h3>
+      <h3 class="tamil">முதல்வரின் தெருவணிகர் திட்டம்</h3>
+      <p class="english">Financial support and protection to licensed vendors affected during pandemic or displacement.</p>
+      <p class="tamil">உரிமம் பெற்ற தெருவணிகர்களுக்கு நிதி மற்றும் பாதுகாப்பு.</p>
+    </a>
+  
+    <!-- Card 6 -->
+    <a class="card" href="https://www.sidbi.in/en/msme-support/schemes" target="_blank">
+      <h3 class="english">Bank Linkage Schemes</h3>
+      <h3 class="tamil">வங்கி இணைப்பு திட்டங்கள்</h3>
+      <p class="english">Support to open bank accounts and access working capital for vendor businesses.</p>
+      <p class="tamil">வணிகர்களுக்கான வங்கி கணக்குகள் மற்றும் தொழில் மூலதனத்திற்கு ஆதரவு.</p>
+    </a>
+  
+    <!-- Card 7 -->
+    <a class="card" href="https://www.meity.gov.in/digital-payment-campaigns" target="_blank">
+      <h3 class="english">Digital India Street Vendor Program</h3>
+      <h3 class="tamil">டிஜிட்டல் இந்திய தெருவணிகர் திட்டம்</h3>
+      <p class="english">Encourages QR code payments and digital literacy among vendors for cashless transactions.</p>
+      <p class="tamil">QR குறியீட்டு கட்டணங்கள் மற்றும் டிஜிட்டல் கல்வி ஊக்குவிப்பு.</p>
+    </a>
+  
+    <!-- Card 8 -->
+    <a class="card" href="https://mohua.gov.in/" target="_blank">
+      <h3 class="english">Urban Street Vendor Planning Zones</h3>
+      <h3 class="tamil">நகர தெருவணிகர் திட்ட மண்டலங்கள்</h3>
+      <p class="english">Designated areas in cities for safe, hygienic, and legal vending activities.</p>
+      <p class="tamil">தவறாத இடங்களில் சுத்தமான மற்றும் சட்டபூர்வமான விற்பனைக்கு இடங்கள்.</p>
+    </a>
+  
+    <!-- Card 9 -->
+    <a class="card" href="https://www.tnsdc.tn.gov.in/" target="_blank">
+      <h3 class="english">Women Vendor Empowerment (TN)</h3>
+      <h3 class="tamil">பெண்கள் வணிகர் மேம்பாடு (தமிழ்நாடு)</h3>
+      <p class="english">Special microloan and self-help group support for women street vendors.</p>
+      <p class="tamil">பெண்கள் வணிகர்களுக்கான சிறு கடன் மற்றும் குழு ஆதரவு.</p>
+    </a>
+  
+    <!-- Card 10 -->
+    <a class="card" href="https://eshram.gov.in/" target="_blank">
+      <h3 class="english">Health & Insurance Schemes</h3>
+      <h3 class="tamil">சுகாதார மற்றும் காப்பீட்டு திட்டங்கள்</h3>
+      <p class="english">Medical insurance, E-Shram card benefits, and vendor health check-up camps.</p>
+      <p class="tamil">மருத்துவ காப்பீடு, இ-ஷ்ரம் நலன்கள் மற்றும் சுகாதார முகாம்கள்.</p>
+    </a>
+  </div>
+  
+  <footer>
+    &copy; 2025 Street Vendor Support. All Rights Reserved.
+  </footer>
+
+  <script>
+    function toggleLanguage() {
+      const tamilEls = document.querySelectorAll('.tamil');
+      const engEls = document.querySelectorAll('.english');
+      const isTamilVisible = tamilEls[0].style.display === 'block';
+
+      tamilEls.forEach(el => el.style.display = isTamilVisible ? 'none' : 'block');
+      engEls.forEach(el => el.style.display = isTamilVisible ? 'block' : 'none');
+
+      document.querySelector('.lang-toggle').textContent = isTamilVisible ? 'தமிழ்' : 'English';
+    }
+  </script>
+
+</body>
+</html>

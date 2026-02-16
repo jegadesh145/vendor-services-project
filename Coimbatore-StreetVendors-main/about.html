@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us - Street Vendor Support</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to bottom right, #fff3e0, #e0f7fa);
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: #0d3b66;
+      color: #fff;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .logo span {
+      color: #f4d35e;
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+    }
+
+    .nav-links li {
+      margin: 0 15px;
+    }
+
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: #f4d35e;
+    }
+
+    .lang-toggle {
+      margin-left: 20px;
+      background: #f4d35e;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      color: #0d3b66;
+    }
+
+    header {
+      background-image: url(img/31752197_7784288.jpg);
+      background-size: cover;
+      background-position: center;
+      height: 60vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-shadow: 2px 2px 5px #000;
+      animation: fadeInHeader 2s ease-in;
+    }
+
+    @keyframes fadeInHeader {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    header h1 {
+      font-size: 3rem;
+      text-align: center;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .section-card {
+      background: #fff;
+      border-radius: 20px;
+      padding: 30px;
+      margin-bottom: 40px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+      animation: floatCard 1.2s ease-in-out;
+    }
+
+    @keyframes floatCard {
+      0% { transform: scale(0.9); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+
+    .section-card h2 {
+      color: #0d3b66;
+      margin-bottom: 15px;
+    }
+
+    .section-card p {
+      margin-bottom: 10px;
+      line-height: 1.6;
+    }
+
+    .section-image {
+      background-image: url(img/24237610_6922108.jpg);
+      background-size: cover;
+      background-position: center;
+      height: 300px;
+      border-radius: 20px;
+      margin: 40px 0;
+      animation: slideIn 1.5s ease-in-out;
+    }
+
+    @keyframes slideIn {
+      from { transform: translateX(-100%); opacity: 0; }
+      to { transform: translateX(0); opacity: 1; }
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #0d3b66;
+      color: #fff;
+      font-size: 14px;
+    }
+
+    .tamil { display: none; }
+
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">Street<span>Support</span></div>
+    <div class="nav-right">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <button class="lang-toggle" onclick="toggleLanguage()">தமிழ்</button>
+    </div>
+  </nav>
+
+  <header>
+    <h1 class="english">About Our Mission in Coimbatore</h1>
+    <h1 class="tamil">கோயம்புத்தூரில் எங்கள் பணியைப் பற்றி</h1>
+  </header>
+
+  <section>
+    <div class="section-card">
+      <h2 class="english">Who We Are</h2>
+      <h2 class="tamil">எங்களை பற்றி</h2>
+      <p class="english">We are a community initiative dedicated to supporting street vendors across Coimbatore with access to licensing, financial literacy, and digital tools to grow their business sustainably.</p>
+      <p class="tamil">கோயம்புத்தூரில் தெருவணிகர்களை உரிமம், நிதி கல்வி மற்றும் டிஜிட்டல் தொழில்நுட்பங்களின் வாயிலாக ஆதரிக்க ஒரு சமூக முயற்சியாக நாங்கள் செயல்படுகிறோம்.</p>
+    </div>
+
+    <div class="section-image"></div>
+
+    <div class="section-card">
+      <h2 class="english">Why It Matters</h2>
+      <h2 class="tamil">ஏன் இது முக்கியம்</h2>
+      <p class="english">Street vendors are a vital part of the local economy. We aim to empower them by connecting with municipal resources, reducing exploitation, and ensuring their rights are protected.</p>
+      <p class="tamil">தெருவணிகர்கள் உள்ளூர் பொருளாதாரத்தின் முக்கிய அங்கமாக இருக்கின்றனர். அவர்கள் உரிமைகள் பாதுகாக்கப்பட வேண்டும் என்பதற்காக நகராட்சியுடன் இணைந்து நாங்கள் பணியாற்றுகிறோம்.</p>
+    </div>
+
+    <div class="section-card">
+      <h2 class="english">Our Vision for Coimbatore</h2>
+      <h2 class="tamil">கோயம்புத்தூருக்கான எங்கள் பார்வை</h2>
+      <p class="english">To create a city where every vendor has access to clean vending zones, support services, and technology that brings dignity to their livelihood.</p>
+      <p class="tamil">ஒவ்வொரு வணிகருக்கும் சுத்தமான விற்பனை இடங்கள், ஆதரவு சேவைகள் மற்றும் வாழ்க்கைக்கு மரியாதையை வழங்கும் தொழில்நுட்பம் கிடைக்கும் நகரமாக கோயம்புத்தூரை மாற்றுவதே எங்கள் நோக்கம்.</p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Street Vendor Support - Coimbatore. All Rights Reserved.
+  </footer>
+
+  <script>
+    function toggleLanguage() {
+      const tamilEls = document.querySelectorAll('.tamil');
+      const engEls = document.querySelectorAll('.english');
+      const isTamilVisible = tamilEls[0].style.display === 'block';
+
+      tamilEls.forEach(el => el.style.display = isTamilVisible ? 'none' : 'block');
+      engEls.forEach(el => el.style.display = isTamilVisible ? 'block' : 'none');
+
+      const btn = document.querySelector('.lang-toggle');
+      btn.textContent = isTamilVisible ? 'தமிழ்' : 'English';
+    }
+  </script>
+
+</body>
+</html>

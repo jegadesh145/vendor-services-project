@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Non-Licensed Street Vendors</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to bottom right, #fff3e0, #ffe0b2);
+      color: #333;
+      line-height: 1.6;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: #6d4c41;
+      color: #fff;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .logo span {
+      color: #ffb74d;
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+    }
+
+    .nav-links li {
+      margin: 0 15px;
+    }
+
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: #ffb74d;
+    }
+
+    .lang-toggle {
+      margin-left: 20px;
+      background: #ffb74d;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      color: #4e342e;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: linear-gradient(to right, #ffe0b2, #d7ccc8);
+      color: #4e342e;
+      border-radius: 0 0 30px 30px;
+    }
+
+    header h1 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 15px;
+      padding: 25px;
+      margin-bottom: 30px;
+      box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+      transform: perspective(800px) rotateX(2deg);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: perspective(800px) rotateX(0deg) scale(1.01);
+    }
+
+    .card h2 {
+      color: #4e342e;
+      margin-bottom: 15px;
+    }
+
+    .card ul {
+      padding-left: 20px;
+    }
+
+    .card li {
+      margin-bottom: 10px;
+    }
+
+    .cta {
+      text-align: center;
+      padding: 40px 20px;
+      background: linear-gradient(to right, #ffb74d, #ff9800);
+      border-radius: 20px;
+      margin: 50px 0;
+    }
+
+    .cta h2 {
+      color: #4e342e;
+      margin-bottom: 20px;
+    }
+
+    .cta button {
+      background: #4e342e;
+      color: #fff;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 30px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .cta button:hover {
+      background: #3e2723;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #6d4c41;
+      color: #fff;
+      font-size: 14px;
+    }
+
+    .tamil {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">Street<span>Support</span></div>
+    <div class="nav-right">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Support</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="lang-toggle" onclick="toggleLanguage()">தமிழ்</button>
+    </div>
+  </nav>
+
+  <header>
+    <h1 class="english">Non-Licensed Street Vendors</h1>
+    <h1 class="tamil">உரிமம் இல்லாத தெருவணிகர்கள்</h1>
+    <p class="english">Understanding their challenges and offering support</p>
+    <p class="tamil">அவர்கள் சந்திக்கும் சவால்களை புரிந்து கொண்டு உதவுவோம்</p>
+  </header>
+
+  <div class="container">
+
+    <div class="card">
+      <h2 class="english">Challenges They Face</h2>
+      <h2 class="tamil">அவர்கள் எதிர்கொள்ளும் சவால்கள்</h2>
+      <ul class="english">
+        <li>Frequent eviction and harassment</li>
+        <li>No access to formal welfare programs</li>
+        <li>Lack of legal recognition or ID</li>
+        <li>Limited income security and poor infrastructure</li>
+      </ul>
+      <ul class="tamil">
+        <li>அடிக்கடி வெளியேற்றம் மற்றும் தொல்லைகள்</li>
+        <li>அரசுத் திட்டங்களில் சேர முடியாத நிலை</li>
+        <li>சட்ட ரீதியான அடையாளம் இல்லை</li>
+        <li>வருமான பாதுகாப்பு மற்றும் அடிப்படை வசதிகள் இல்லை</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2 class="english">How We Can Help</h2>
+      <h2 class="tamil">எப்படி உதவலாம்</h2>
+      <ul class="english">
+        <li>Assistance in getting legal vending licenses</li>
+        <li>Awareness programs about their rights</li>
+        <li>Help with ID and registration</li>
+        <li>Training and health safety workshops</li>
+      </ul>
+      <ul class="tamil">
+        <li>சட்ட உரிமம் பெறுவதற்கான உதவி</li>
+        <li>அவர்களின் உரிமைகள் குறித்த விழிப்புணர்வு</li>
+        <li>அடையாள அட்டை மற்றும் பதிவு உதவி</li>
+        <li>பயிற்சி மற்றும் சுகாதார பாதுகாப்பு முகாம்கள்</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2 class="english">Additional Support</h2>
+      <h2 class="tamil">கூடுதல் உதவிகள்</h2>
+      <ul class="english">
+        <li>Connect with microfinance institutions</li>
+        <li>Organize community vendor groups</li>
+        <li>Mobile app for registration & updates</li>
+        <li>Legal clinics for advice & protection</li>
+      </ul>
+      <ul class="tamil">
+        <li>மைக்ரோ நிதி நிறுவனங்களுடன் இணைப்பு</li>
+        <li>சமூக வணிகர் குழுக்களை ஏற்படுத்துதல்</li>
+        <li>பதிவு மற்றும் புதுப்பிக்க மொபைல் செயலி</li>
+        <li>சட்ட ஆலோசனை மற்றும் பாதுகாப்பு முகாம்கள்</li>
+      </ul>
+    </div>
+
+    <div class="cta">
+      <h2 class="english">Join Us to Support Non-Licensed Vendors</h2>
+      <h2 class="tamil">உரிமம் இல்லாத வணிகர்களுக்கு உதவ எங்களை சேருங்கள்</h2>
+      <button onclick="contactUs()">Contact Us</button>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Street Vendor Support. All Rights Reserved.
+  </footer>
+
+  <script>
+    function toggleLanguage() {
+      const tamilEls = document.querySelectorAll('.tamil');
+      const engEls = document.querySelectorAll('.english');
+      const isTamilVisible = tamilEls[0].style.display === 'block';
+
+      tamilEls.forEach(el => el.style.display = isTamilVisible ? 'none' : 'block');
+      engEls.forEach(el => el.style.display = isTamilVisible ? 'block' : 'none');
+
+      const btn = document.querySelector('.lang-toggle');
+      btn.textContent = isTamilVisible ? 'தமிழ்' : 'English';
+    }
+
+    function contactUs() {
+      alert("Thank you for reaching out! Our team will contact you shortly.");
+    }
+  </script>
+
+</body>
+</html>

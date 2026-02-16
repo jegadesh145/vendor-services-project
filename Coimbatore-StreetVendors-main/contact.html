@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact - Street Vendor Support</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to bottom right, #e3f2fd, #fce4ec);
+      color: #333;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: #0d3b66;
+      color: #fff;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .logo span {
+      color: #f4d35e;
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+    }
+
+    .nav-links li {
+      margin: 0 15px;
+    }
+
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: #f4d35e;
+    }
+
+    .lang-toggle {
+      margin-left: 20px;
+      background: #f4d35e;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      color: #0d3b66;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background-image: url('https://upload.wikimedia.org/wikipedia/commons/f/f2/Street_vendors_Coimbatore.jpg');
+      background-size: cover;
+      background-position: center;
+      color: #fff;
+      border-radius: 0 0 30px 30px;
+      backdrop-filter: brightness(0.4);
+    }
+
+    header h1 {
+      font-size: 36px;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 50px auto;
+      padding: 20px;
+      background: #ffffffd6;
+      border-radius: 20px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+      backdrop-filter: blur(8px);
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    section h2 {
+      margin-bottom: 15px;
+      font-size: 28px;
+      color: #0d3b66;
+    }
+
+    label {
+      display: block;
+      margin: 10px 0 5px;
+      font-weight: 600;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      margin-bottom: 20px;
+      transition: box-shadow 0.3s ease;
+    }
+
+    input:focus, textarea:focus {
+      box-shadow: 0 0 8px rgba(13, 59, 102, 0.4);
+      outline: none;
+    }
+
+    button {
+      background: #0d3b66;
+      color: #fff;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 30px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background: #083255;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #0d3b66;
+      color: #fff;
+      font-size: 14px;
+    }
+
+    .tamil { display: none; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">Street<span>Support</span></div>
+    <div class="nav-right">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="schems.html">Schemes</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="lang-toggle" onclick="toggleLanguage()">தமிழ்</button>
+    </div>
+  </nav>
+
+  <header>
+    <h1 class="english">Contact & Complaints</h1>
+    <h1 class="tamil">தொடர்பு மற்றும் புகார் பதிவு</h1>
+  </header>
+
+  <div class="container">
+    <section>
+      <h2 class="english">Contact Us</h2>
+      <h2 class="tamil">எங்களை தொடர்புகொள்ள</h2>
+      <form>
+        <label class="english">Your Name</label>
+        <label class="tamil">உங்கள் பெயர்</label>
+        <input type="text" placeholder="Enter your name" />
+
+        <label class="english">Email Address</label>
+        <label class="tamil">மின்னஞ்சல் முகவரி</label>
+        <input type="email" placeholder="Enter your email" />
+
+        <label class="english">Message</label>
+        <label class="tamil">செய்தி</label>
+        <textarea rows="4" placeholder="Write your message here..."></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+    <section>
+      <h2 class="english">Raise a Complaint</h2>
+      <h2 class="tamil">புகார் பதிவு செய்யவும்</h2>
+      <form>
+        <label class="english">Issue Type</label>
+        <label class="tamil">பிரச்சனை வகை</label>
+        <input type="text" placeholder="e.g. Harassment, Eviction" />
+
+        <label class="english">Details of Complaint</label>
+        <label class="tamil">புகார் விவரங்கள்</label>
+        <textarea rows="5" placeholder="Describe the issue faced..."></textarea>
+
+        <button type="submit">Submit Complaint</button>
+      </form>
+    </section>
+  </div>
+
+  <footer>
+    &copy; 2025 Street Vendor Support. All Rights Reserved.
+  </footer>
+
+  <script>
+    function toggleLanguage() {
+      const tamilEls = document.querySelectorAll('.tamil');
+      const engEls = document.querySelectorAll('.english');
+      const isTamilVisible = tamilEls[0].style.display === 'block';
+
+      tamilEls.forEach(el => el.style.display = isTamilVisible ? 'none' : 'block');
+      engEls.forEach(el => el.style.display = isTamilVisible ? 'block' : 'none');
+
+      document.querySelector('.lang-toggle').textContent = isTamilVisible ? 'தமிழ்' : 'English';
+    }
+  </script>
+
+</body>
+</html>

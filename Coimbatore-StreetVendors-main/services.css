@@ -1,0 +1,221 @@
+/* services.css */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+  }
+  
+  body {
+    background: linear-gradient(to bottom, #f9f9f9, #eef2f3);
+    color: #333;
+    line-height: 1.6;
+  }
+  
+  nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #0d3b66;
+    color: #fff;
+  }
+  
+  .logo {
+    font-size: 24px;
+    font-weight: bold;
+  }
+  .logo span {
+    color: #f4d35e;
+  }
+  
+  .nav-right {
+    display: flex;
+    align-items: center;
+  }
+  .nav-links {
+    display: flex;
+    list-style: none;
+  }
+  .nav-links li {
+    margin: 0 15px;
+  }
+  .nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+  }
+  .nav-links a:hover {
+    color: #f4d35e;
+  }
+  .lang-toggle {
+    margin-left: 20px;
+    background: #f4d35e;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  
+  /* Hero Section */
+  .hero-banner {
+    background: url('img/17c0fa14-4baf-430e-bb45-d5cee3419533.jpg') no-repeat center center/cover;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+  }
+  .hero-content h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px #00000080;
+  }
+  .hero-content p {
+    font-size: 18px;
+    max-width: 600px;
+    text-shadow: 1px 1px #00000080;
+  }
+  
+  /* Services Overview */
+  .services-overview {
+    padding: 50px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #e0f7fa, #d1c4e9); /* soft blue to violet */
+    color: #0d3b66;
+    position: relative;
+    z-index: 1;
+  }
+  
+  .services-overview::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    border-radius: inherit;
+  }
+
+  .services-overview h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #0d3b66;
+  }
+  
+  .card-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+  
+  .service-card {
+    width: 280px;
+    height: 340px;
+    perspective: 1000px;
+    text-decoration: none;
+  }
+  
+  .service-card .card-front, .service-card .card-back {
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+    transition: transform 0.8s;
+    backface-visibility: hidden;
+    position: absolute;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .card-front {
+    background: linear-gradient(135deg, #f4f4f4, #dbefff); /* soft light gradient */
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    color: #0d3b66;
+    position: relative;
+    z-index: 2;
+    transition: transform 0.5s ease;
+  }
+  
+  .card-front img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin-bottom: 20px;
+  }
+  
+  .card-front h3 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-top: 10px;
+    color: #0d3b66;
+  }
+  .card-back {
+    background: linear-gradient(135deg, #0d3b66, #00798c);
+    color: #fff;
+    transform: rotateY(180deg);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+  }
+  
+  .service-card:hover .card-front {
+    transform: rotateY(180deg);
+  }
+  .service-card:hover .card-back {
+    transform: rotateY(360deg);
+  }
+  
+  .service-card .card-front, .service-card .card-back {
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+  
+  .card-back span {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #f4d35e;
+  }
+  
+  /* CTA Section */
+  .call-to-action {
+    padding: 50px 20px;
+    text-align: center;
+    background: #f4d35e;
+    color: #0d3b66;
+  }
+  .call-to-action h2 {
+    font-size: 28px;
+  }
+  .call-to-action p {
+    margin: 10px 0 20px;
+  }
+  .cta-btn {
+    background: #0d3b66;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: background 0.3s;
+  }
+  .cta-btn:hover {
+    background: #074169;
+  }
+  
+  /* Footer */
+  footer {
+    background: #0d3b66;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+  }
+  

@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Licensed Street Vendors</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to bottom right, #e0f7fa, #f3e5f5);
+      color: #333;
+      line-height: 1.6;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: #0d3b66;
+      color: #fff;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .logo span {
+      color: #f4d35e;
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+    }
+
+    .nav-links li {
+      margin: 0 15px;
+    }
+
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: #f4d35e;
+    }
+
+    .lang-toggle {
+      margin-left: 20px;
+      background: #f4d35e;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      color: #0d3b66;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: linear-gradient(to right, #d1c4e9, #b2ebf2);
+      color: #0d3b66;
+      border-radius: 0 0 30px 30px;
+    }
+
+    header h1 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 15px;
+      padding: 25px;
+      margin-bottom: 30px;
+      box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+      transform: perspective(800px) rotateX(2deg);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: perspective(800px) rotateX(0deg) scale(1.01);
+    }
+
+    .card h2 {
+      color: #0d3b66;
+      margin-bottom: 15px;
+    }
+
+    .card ul {
+      padding-left: 20px;
+    }
+
+    .card li {
+      margin-bottom: 10px;
+    }
+
+    .cta {
+      text-align: center;
+      padding: 40px 20px;
+      background: linear-gradient(to right, #f4d35e, #f9a825);
+      border-radius: 20px;
+      margin: 50px 0;
+    }
+
+    .cta h2 {
+      color: #0d3b66;
+      margin-bottom: 20px;
+    }
+
+    .cta button {
+      background: #0d3b66;
+      color: #fff;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 30px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .cta button:hover {
+      background: #083255;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #0d3b66;
+      color: #fff;
+      font-size: 14px;
+    }
+
+    .tamil {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">Street<span>Support</span></div>
+    <div class="nav-right">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="lang-toggle" onclick="toggleLanguage()">தமிழ்</button>
+    </div>
+  </nav>
+
+  <header>
+    <h1 class="english">Licensed Street Vendors Service</h1>
+    <h1 class="tamil">உரிமம் பெற்ற தெருவணிகர் சேவை</h1>
+    <p class="english">Empowering vendors, supporting communities</p>
+    <p class="tamil">வணிகர்களுக்கு அதிகாரம் அளித்து சமூகங்களை ஆதரிக்கிறது</p>
+  </header>
+
+  <div class="container">
+
+    <div class="card">
+      <h2 class="english">Issues Faced by Street Vendors</h2>
+      <h2 class="tamil">தெருவணிகர்கள் சந்திக்கும் சிக்கல்கள்</h2>
+      <ul class="english">
+        <li>Lack of proper vending zones</li>
+        <li>Eviction threats despite licensing</li>
+        <li>Poor sanitation and waste support</li>
+        <li>Harassment from authorities</li>
+      </ul>
+      <ul class="tamil">
+        <li>தகுந்த விற்பனை பகுதிகள் இல்லை</li>
+        <li>உரிமம் இருந்தும் வெளியேற்றப் படும் அச்சுறுத்தல்</li>
+        <li>தூய்மை வசதிகள் குறைவு</li>
+        <li>அதிகாரிகளின் தொல்லை</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2 class="english">Common Problems</h2>
+      <h2 class="tamil">பொதுவான பிரச்சனைகள்</h2>
+      <ul class="english">
+        <li>Irregular income and unstable business</li>
+        <li>No access to credit or banking</li>
+        <li>Lack of awareness of legal rights</li>
+      </ul>
+      <ul class="tamil">
+        <li>முறைசாரா வருமானம் மற்றும் நிலைத்த தொழில் இல்லாமை</li>
+        <li>வங்கி மற்றும் கடன் வசதிகள் இல்லை</li>
+        <li>சட்ட உரிமைகள் குறித்த விழிப்புணர்வு இல்லாமை</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2 class="english">Our Solutions</h2>
+      <h2 class="tamil">எங்கள் தீர்வுகள்</h2>
+      <ul class="english">
+        <li>Legal licensing support</li>
+        <li>Hygiene training & vending zone design</li>
+        <li>Workshops to educate vendors</li>
+      </ul>
+      <ul class="tamil">
+        <li>சட்ட உரிமை உதவிகள்</li>
+        <li>தூய்மை மற்றும் விற்பனை இட வடிவமைப்பு</li>
+        <li>வணிகர்களுக்கான பயிற்சி முகாம்கள்</li>
+      </ul>
+    </div>
+    <div class="card">
+        <h2 class="english">Additional Solutions</h2>
+        <h2 class="tamil">கூடுதல் தீர்வுகள்</h2>
+        <ul class="english">
+          <li>Digital payment integration (e.g., QR codes)</li>
+          <li>Dedicated mobile app to locate vendors</li>
+          <li>Support for micro-financing & savings</li>
+          <li>Legal aid for dispute resolution</li>
+          <li>Collaboration with local municipalities</li>
+        </ul>
+        <ul class="tamil">
+          <li>டிஜிட்டல் பேமெண்ட் வசதி (QR கோடு)</li>
+          <li>வணிகர் இடங்களை காண்பிக்கும் மொபைல் ஆப்</li>
+          <li>மைக்ரோ-நிதி மற்றும் சேமிப்பு ஆதரவு</li>
+          <li>விவாத தீர்வுக்கான சட்ட உதவி</li>
+          <li>உள்ளூர் நகராட்சி துறையுடன் ஒத்துழைப்பு</li>
+        </ul>
+      </div>
+      
+
+    <div class="cta">
+      <h2 class="english">Need Help? Let’s Get Started</h2>
+      <h2 class="tamil">உதவி தேவைபட்டால், இங்கே தொடங்கலாம்</h2>
+      <button onclick="contactUs()">Contact Us</button>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Street Vendor Support. All Rights Reserved.
+  </footer>
+
+  <script>
+    function toggleLanguage() {
+      const tamilEls = document.querySelectorAll('.tamil');
+      const engEls = document.querySelectorAll('.english');
+      const isTamilVisible = tamilEls[0].style.display === 'block';
+
+      tamilEls.forEach(el => el.style.display = isTamilVisible ? 'none' : 'block');
+      engEls.forEach(el => el.style.display = isTamilVisible ? 'block' : 'none');
+
+      const btn = document.querySelector('.lang-toggle');
+      btn.textContent = isTamilVisible ? 'தமிழ்' : 'English';
+    }
+
+    function contactUs() {
+      alert("Our team will reach out to you soon. Thank you!");
+    }
+  </script>
+
+</body>
+</html>
